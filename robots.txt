@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amrahmed2850-ship-it.github.io/scooter-3/sitemap.xml
